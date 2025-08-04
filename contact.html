@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Malik Ebrahim LLC</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">Malik Ebrahim LLC</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>We'd love to hear from you. Get in touch with us using the form below.</p>
+    </div>
+  </section>
+
+  <section class="contact-main">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h3>Cantact Us</h3>
+        <p><strong>Address:</strong>1001 S. Main St. STE 600, Kalispell, MT 59901 USA</p>
+        <p><strong>Phone:</strong>+93 745505584</p>
+        <p><strong>Email:</strong>support@popalzai.com</p>
+
+      </div>
+
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" action="https://formspree.io/f/mwpqkapj" method="post">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea rows="6" placeholder="Your Message" required></textarea>
+          <!-- Hidden fields (optional but useful) -->
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="box">
+  <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html">
+  
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Malik Ebrahim LLC. All rights reserved.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
